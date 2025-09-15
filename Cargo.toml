@@ -1,0 +1,105 @@
+[package]
+name = "curso-rust-desenvolvimento-web"
+version = "1.0.0"
+edition = "2021"
+authors = ["ETEC Bento Quirino <contato@etecbentoquirino.com.br>"]
+description = "Curso Completo de Rust para Desenvolvimento Web - ETEC Bento Quirino"
+license = "MIT"
+repository = "https://github.com/jackson-sa/curso-rust-desenvolvimento-web"
+homepage = "https://github.com/jackson-sa/curso-rust-desenvolvimento-web"
+documentation = "https://github.com/jackson-sa/curso-rust-desenvolvimento-web"
+keywords = [
+    "rust",
+    "web-development",
+    "actix-web",
+    "yew",
+    "webassembly",
+    "tutorial",
+    "course",
+    "brasil",
+    "etec"
+]
+categories = [
+    "development-tools",
+    "education",
+    "web-programming"
+]
+
+[dependencies]
+# Backend Web Framework
+actix-web = "4.4"
+actix-cors = "0.6"
+actix-files = "0.6"
+
+# Async Runtime
+tokio = { version = "1.35", features = ["full"] }
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Database
+diesel = { version = "2.1", features = ["postgres", "sqlite", "mysql", "chrono"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "sqlite", "chrono"] }
+
+# Authentication & Security
+jsonwebtoken = "9.2"
+argon2 = "0.5"
+uuid = { version = "1.6", features = ["v4", "serde"] }
+
+# Utilities
+chrono = { version = "0.4", features = ["serde"] }
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# Configuration
+config = "0.13"
+dotenvy = "0.15"
+
+# Testing
+actix-web-test = "4.2"
+tokio-test = "0.4"
+
+[dev-dependencies]
+# Development tools
+cargo-watch = "8.5"
+
+# WASM dependencies (for frontend examples)
+wasm-bindgen = "0.2"
+js-sys = "0.3"
+web-sys = "0.3"
+console_error_panic_hook = "0.1"
+console_log = "1.0"
+
+# Yew dependencies (for frontend examples)
+yew = "0.21"
+yew-router = "0.18"
+gloo = "0.10"
+
+# Tauri dependencies (for desktop examples)
+tauri = { version = "1.5", features = ["api-all"] }
+
+[profile.dev]
+opt-level = 0
+debug = true
+split-debuginfo = "unpacked"
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = true
+codegen-units = 1
+panic = "abort"
+
+# WASM specific profile
+[profile.release-wasm]
+inherits = "release"
+opt-level = "z"
+lto = true
+codegen-units = 1
+
+# Override for wasm32 target
+[profile.release.package."*"]
+opt-level = 3
