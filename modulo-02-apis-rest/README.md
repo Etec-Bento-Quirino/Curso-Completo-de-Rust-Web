@@ -1,5 +1,9 @@
 # 🔧 Módulo 2: APIs REST com Actix Web
 
+**[⬅️ Anterior: Módulo 1 - Fundamentos Web](../modulo-01-fundamentos-web/README.md)** | **[🏠 Índice Principal](../README.md)** | **[➡️ Próximo: Módulo 3 - Frontend Yew](../modulo-03-frontend-yew/README.md)**
+
+---
+
 ## 🎯 **Objetivos de Aprendizagem**
 
 Ao final deste módulo, você será capaz de:
@@ -630,7 +634,9 @@ Implemente cache com TTL para endpoints de leitura.
 
 ---
 
-**Próximo Módulo**: [Módulo 3: Frontend com Yew](../modulo-03-frontend-yew/README.md)
+## 🧭 **Navegação do Curso**
+
+**[⬅️ Anterior: Módulo 1 - Fundamentos Web](../modulo-01-fundamentos-web/README.md)** | **[🏠 Índice Principal](../README.md)** | **[➡️ Próximo: Módulo 3 - Frontend Yew](../modulo-03-frontend-yew/README.md)**
 
 ---
 

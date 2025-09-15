@@ -1,5 +1,9 @@
 # 🏗️ Módulo 1: Fundamentos Web em Rust
 
+**[🏠 Voltar ao Índice Principal](../README.md)** | **[➡️ Próximo: Módulo 2 - APIs REST](../modulo-02-apis-rest/README.md)**
+
+---
+
 ## 🎯 **Objetivos de Aprendizagem**
 
 Ao final deste módulo, você será capaz de:
@@ -410,7 +414,9 @@ Crie um endpoint que retorna informações sobre o sistema operacional.
 
 ---
 
-**Próximo Módulo**: [Módulo 2: APIs REST com Actix Web](../modulo-02-apis-rest/README.md)
+## 🧭 **Navegação do Curso**
+
+**[🏠 Voltar ao Índice Principal](../README.md)** | **[➡️ Próximo: Módulo 2 - APIs REST](../modulo-02-apis-rest/README.md)**
 
 ---
 

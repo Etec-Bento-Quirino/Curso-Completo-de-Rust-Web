@@ -1,5 +1,11 @@
 # 🌐 Curso Completo de Rust para Desenvolvimento Web
 
+**Professor:** Jackson Sá  
+**Instituição:** ETEC Bento Quirino - Campinas/SP  
+**Baseado em:** Ecossistema Rust para Web e melhores práticas
+
+---
+
 ## 🎯 **Objetivo do Curso**
 
 Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde APIs REST robustas até aplicações frontend com WebAssembly. Os alunos aprenderão a construir aplicações web completas, seguras e de alto desempenho usando o ecossistema Rust.
@@ -15,12 +21,30 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 
 ## 📚 **Estrutura do Curso Completo**
 
+### 🗺️ **Índice de Navegação Rápida**
+
+| Módulo | Título | Descrição | Link |
+|--------|--------|-----------|------|
+| 01 | 🏗️ Fundamentos Web | Servidor HTTP básico e conceitos fundamentais | **[📖 Acessar](modulo-01-fundamentos-web/README.md)** |
+| 02 | 🔧 APIs REST | Framework Actix Web e APIs completas | **[📖 Acessar](modulo-02-apis-rest/README.md)** |
+| 03 | 🎨 Frontend Yew | Componentes frontend em Rust | **[📖 Acessar](modulo-03-frontend-yew/README.md)** |
+| 04 | ⚡ WebAssembly | Compilação para WASM e performance | **[📖 Acessar](modulo-04-webassembly/README.md)** |
+| 05 | 🗄️ Bancos de Dados | Diesel ORM e persistência | **[📖 Acessar](modulo-05-bancos-dados/README.md)** |
+| 06 | 🔐 Autenticação | JWT, segurança e autenticação | **[📖 Acessar](modulo-06-autenticacao/README.md)** |
+| 07 | 📱 Desktop Tauri | Aplicações desktop híbridas | **[📖 Acessar](modulo-07-desktop-tauri/README.md)** |
+| 08 | 🚀 Deploy | Produção, Docker e performance | **[📖 Acessar](modulo-08-deploy/README.md)** |
+| 09 | 🧪 Testes CI/CD | Testes e integração contínua | **[📖 Acessar](modulo-09-testes/README.md)** |
+| 10 | 🎯 Projeto Final | E-commerce full-stack completo | **[📖 Acessar](modulo-10-projeto-final/README.md)** |
+
+---
+
 ### **Módulo 1: 🏗️ Fundamentos Web em Rust**
 - Introdução ao desenvolvimento web com Rust
 - HTTP e conceitos fundamentais
 - Primeiro servidor web básico
 - Roteamento e middleware
 - **Projeto**: Servidor HTTP simples
+- **[📖 Ver Módulo 1](modulo-01-fundamentos-web/README.md)**
 
 ### **Módulo 2: 🔧 APIs REST com Actix Web**
 - Framework Actix Web completo
@@ -28,6 +52,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - Handlers e extractors
 - Serialização JSON com Serde
 - **Projeto**: API REST para gerenciamento de usuários
+- **[📖 Ver Módulo 2](modulo-02-apis-rest/README.md)**
 
 ### **Módulo 3: 🎨 Frontend com Yew**
 - Framework Yew (React-like em Rust)
@@ -35,6 +60,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - Estado e ciclo de vida
 - Comunicação com APIs
 - **Projeto**: Dashboard web interativo
+- **[📖 Ver Módulo 3](modulo-03-frontend-yew/README.md)**
 
 ### **Módulo 4: ⚡ WebAssembly (WASM)**
 - Compilação Rust para WASM
@@ -42,6 +68,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - Performance e otimizações
 - Ferramentas de desenvolvimento
 - **Projeto**: Calculadora WASM de alta performance
+- **[📖 Ver Módulo 4](modulo-04-webassembly/README.md)**
 
 ### **Módulo 5: 🗄️ Bancos de Dados**
 - Diesel ORM completo
@@ -49,6 +76,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - Queries avançadas
 - Connection pooling
 - **Projeto**: Sistema de blog com persistência
+- **[📖 Ver Módulo 5](modulo-05-bancos-dados/README.md)**
 
 ### **Módulo 6: 🔐 Autenticação e Segurança**
 - JWT e sessões seguras
@@ -56,6 +84,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - CORS e segurança HTTP
 - Rate limiting
 - **Projeto**: Sistema de autenticação completo
+- **[📖 Ver Módulo 6](modulo-06-autenticacao/README.md)**
 
 ### **Módulo 7: 📱 Aplicações Desktop com Tauri**
 - Framework Tauri para desktop apps
@@ -63,6 +92,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - APIs nativas do sistema
 - Distribuição de aplicações
 - **Projeto**: Aplicação desktop híbrida
+- **[📖 Ver Módulo 7](modulo-07-desktop-tauri/README.md)**
 
 ### **Módulo 8: 🚀 Deploy e Performance**
 - Deploy em produção
@@ -70,6 +100,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - Monitoramento e logs
 - Otimização de performance
 - **Projeto**: Deploy completo em cloud
+- **[📖 Ver Módulo 8](modulo-08-deploy/README.md)**
 
 ### **Módulo 9: 🧪 Testes e CI/CD**
 - Testes unitários e de integração
@@ -77,6 +108,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - GitHub Actions
 - Testes de performance
 - **Projeto**: Pipeline CI/CD completo
+- **[📖 Ver Módulo 9](modulo-09-testes/README.md)**
 
 ### **Módulo 10: 🎯 Projeto Full-Stack Completo**
 - Arquitetura de aplicação completa
@@ -84,6 +116,7 @@ Este curso abrangente ensina desenvolvimento web moderno utilizando Rust, desde 
 - Deploy e monitoramento
 - Documentação e manutenção
 - **Projeto Final**: E-commerce completo
+- **[📖 Ver Módulo 10](modulo-10-projeto-final/README.md)**
 
 ## 🎓 **Objetivos de Aprendizagem**
 

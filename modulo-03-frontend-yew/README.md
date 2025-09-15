@@ -1,5 +1,9 @@
 # 🎨 Módulo 3: Frontend com Yew
 
+**[⬅️ Anterior: Módulo 2 - APIs REST](../modulo-02-apis-rest/README.md)** | **[🏠 Índice Principal](../README.md)** | **[➡️ Próximo: Módulo 4 - WebAssembly](../modulo-04-webassembly/README.md)**
+
+---
+
 ## 🎯 **Objetivos de Aprendizagem**
 
 Ao final deste módulo, você será capaz de:
@@ -156,7 +160,9 @@ Desenvolva uma interface de chat em tempo real.
 
 ---
 
-**Próximo Módulo**: [Módulo 4: WebAssembly (WASM)](../modulo-04-webassembly/README.md)
+## 🧭 **Navegação do Curso**
+
+**[⬅️ Anterior: Módulo 2 - APIs REST](../modulo-02-apis-rest/README.md)** | **[🏠 Índice Principal](../README.md)** | **[➡️ Próximo: Módulo 4 - WebAssembly](../modulo-04-webassembly/README.md)**
 
 ---
 
